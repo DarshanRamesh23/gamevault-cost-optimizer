@@ -1,0 +1,1 @@
+{"statusCode": 200, "body": "{\"flagged\": 1, \"snapshots\": [{\"SnapshotId\": \"snap-098b46b3a9d561007\", \"VolumeId\": \"vol-0ce58062eb27cc4b8\", \"AgeDays\": 0, \"SizeGB\": 1, \"EstimatedMonthlyCost\": 0.05}]}"}
